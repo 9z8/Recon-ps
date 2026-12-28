@@ -10,7 +10,7 @@
 #                                  |  curiosity killed the cat                                               #   Senior  )==*(`     `) ~ \   Hack          #                        
 #                                  |  but satisfaction brought him back                                      #          /     \     /     \                #    
 #__________________________________|_________________________________________________________________________#          |     |     ) ~   (                #
-#  notsenior.dev | ayo.so/senior                                                                             #         /       \   /     ~ \               #
+#   ayo.so/senior                                                                                            #         /       \   /     ~ \               #
 #  github.com/9z8                                                                                            #         \       /   \~     ~/               #         
 #  twitter.com/seniorqy3                                                                                     #   /\_/\_/\__  _/_/\_/\__~__/_/\_/\_/\_/\_/\_#                     
 #  instagram.com/qy3                                                                                         #  |  |  |  | ) ) |  |  | ((  |  |  |  |  |  |#              
